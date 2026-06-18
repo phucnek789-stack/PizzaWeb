@@ -1,0 +1,79 @@
+.banner {
+  height: 525px;
+  background-color: rgb(234, 154, 132);
+  justify-content: center;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bannerbox {
+  width: 100%;
+  max-width: 1200px;
+  max-height: 500px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+
+.bannerimg {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.bannerimg img {
+  width: 100%;
+  max-height: 500px;
+  flex-shrink: 0;
+}
+.bannerimg a{
+  width: 100%;
+  max-height: 500px;
+  flex-shrink: 0;
+}
+.dots {
+  margin-top: 25px; 
+  text-align: center;
+ justify-content: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: #713b14;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-45%);
+  background: rgba(160, 105, 53, 0.7);
+  border: none;
+  font-size: 50px;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.5s;
+  color: black;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover {
+  color: rgb(65, 48, 21);
+}
+.next:hover {
+  color: rgb(65, 48, 21);
+}

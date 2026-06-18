@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pizza Web</title>
+  <link rel="stylesheet" href="../../css/Menu/style.css">
+    <link rel="stylesheet" href="../../css/header.css"> 
+<link rel="stylesheet" href="../../css/footer.css"> 
+</head>
+<body>
+
+  <!-- Header -->
+    <header>
+     <nav class="container">
+        <div class="allLogo">
+        <a href="../../website/Home/Home.html" id="logo" >
+            <img src="../../ảnh/Home/pixlr-image-generator-687c473e3610909ef03ba345-Photoroom.png"  alt="PizzaFooder Logo"  >
+            
+            </a>
+            <a href="../../website/Home/Home.html" id="brandname" >
+            <b>PizzaFooder</b>
+            </a></div>
+        <ul id="menu">
+            <li id><a href="../../website/Menu/text.html"><b>Thực đơn</b></a></li>
+           
+    </ul>
+  </nav>
+  </header>
+
+<nav class="menu">
+     <a href="../../website/Menu/text.html">Pizza</a>
+      <a href="../../website/Menu/monAnKem.html">Món ăn kèm</a>
+      <a href="../../website/Menu/thucUong.html">Nước uống</a>
+    </nav>
+  <!-- Main Content -->
+<div class="size-selector">
+  <label>Chọn kích thước pizza:</label>
+  <div class="size-options">
+    <label>
+      <input type="radio" name="size" checked onclick="window.location.href='../../website/Menu/text.html'" />
+      <span>Vừa-9inch</span>
+    </label>
+    <label>
+      <input type="radio" name="size" onclick="window.location.href='../../website/Menu/Size12.html'" />
+      <span>Lớn-12inch</span>
+    </label>
+  </div>
+</div>
+
+  <div class="main-container"> 
+  
+
+    <section class="product-grid">
+   <!-- Hải sản -->
+    
+<!-- Hải sản -->
+<div class="product" onclick="openModal('Pizza Hải Sản Xốt Mayonnaise 9inch', 195000, '../../ảnh/Menu/h1.jpg', 'Tôm, Mực, Thanh Cua, Phô Mai Mozzarella, Xốt Mayonnaise, Húng Tây, Hành')">
+  <img src="../../ảnh/Menu/h1.jpg" alt="Pizza Hải Sản Xốt Mayonnaise">
+  <h3>Pizza Hải Sản Xốt Mayonnaise</h3>
+  <p>195.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Hải Sản Nhiệt Đới Xốt Tiêu 9inch', 195000, '../../ảnh/Menu/h2.jpg', 'Tôm, Mực, Phô Mai Mozzarella, Phô Mai Cheddar, Thơm, Hành Tây, Xốt Tiêu Đen')">
+  <img src="../../ảnh/Menu/h2.jpg" alt="Pizza Hải Sản Nhiệt Đới Xốt Tiêu">
+  <h3>Pizza Hải Sản Nhiệt Đới Xốt Tiêu</h3>
+  <p>195.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Hải Sản Xốt Cà Chua 9inch', 195000, '../../ảnh/Menu/h3.jpg', 'Tôm, Mực, Thanh Cua, Phô Mai Mozzarella, Xốt Cà Chua, Hành Tây')">
+  <img src="../../ảnh/Menu/h3.jpg" alt="Pizza Hải Sản Xốt Cà Chua">
+  <h3>Pizza Hải Sản Xốt Cà Chua</h3>
+  <p>195.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Hải Sản Sốt Pesto 9inch', 195000, '../../ảnh/Menu/h4.png', 'Tôm, Mực, Thanh Cua, Phô Mai Mozzarella, Xốt Pesto, Hành Tây')">
+  <img src="../../ảnh/Menu/h4.png" alt="Pizza Hải Sản Sốt Pesto">
+  <h3>Pizza Hải Sản Sốt Pesto</h3>
+  <p>195.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<!-- Thịt & Xúc xích -->
+<div class="product" onclick="openModal('Pizza Dăm Bông Bắp 9inch', 175000, '../../ảnh/Menu/h5.jpg', 'Thịt Dăm Bông, Thịt Xông Khói, Bắp, Phô Mai Mozzarella, Xốt Phô Mai')">
+  <img src="../../ảnh/Menu/h5.jpg" alt="Pizza Dăm Bông Bắp">
+  <h3>Pizza Dăm Bông Bắp</h3>
+  <p>175.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Xúc Xích Xốt Phô Mai 9inch', 175000, '../../ảnh/Menu/h6.jpg', 'Xúc Xích , Phô Mai Mozzarella, Xốt Phô Mai')">
+  <img src="../../ảnh/Menu/h6.jpg" alt="Pizza Xúc Xích Xốt Phô Mai">
+  <h3>Pizza Xúc Xích Xốt Phô Mai</h3>
+  <p>175.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Gà Heo Xốt Phô Mai 9inch', 175000, '../../ảnh/Menu/h7.jpg', 'Thịt Gà, Thịt Heo Xông Khói, Phô Mai Mozzarella, Xốt Phô Mai')">
+  <img src="../../ảnh/Menu/h7.jpg" alt="Pizza Gà Heo Xốt Phô Mai">
+  <h3>Pizza Gà Heo Xốt Phô Mai</h3>
+  <p>175.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Xúc Xích Ý 9inch', 175000, '../../ảnh/Menu/h14.jpg', 'Xúc Xích Pepperoni, Xốt Cà Chua, Phô Mai Mozzarella')">
+  <img src="../../ảnh/Menu/h14.jpg" alt="Pizza Xúc Xích Ý">
+  <h3>Pizza Xúc Xích Ý</h3>
+  <p>175.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<!-- Thập cẩm & Burger -->
+<div class="product" onclick="openModal('Pizza Thập Cẩm Thượng Hạng 9inch', 225000, '../../ảnh/Menu/h8.jpg', 'Thịt Bò, Thịt Gà, Xúc Xích, Phô Mai Mozzarella, Olive, Ớt Chuông Xanh, Nấm, Hành Tây')">
+  <img src="../../ảnh/Menu/h8.jpg" alt="Pizza Thập Cẩm Thượng Hạng">
+  <h3>Pizza Thập Cẩm Thượng Hạng</h3>
+  <p>225.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza 5 Loại Thịt 9inch', 225000, '../../ảnh/Menu/h9.jpg', 'Thịt Bò, Thịt Gà, Thịt Heo, Xúc Xích, Thịt Xông Khói, Phô Mai Mozzarella')">
+  <img src="../../ảnh/Menu/h9.jpg" alt="Pizza 5 Loại Thịt">
+  <h3>Pizza 5 Loại Thịt</h3>
+  <p>225.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<!-- Rau củ & Phô mai -->
+<div class="product" class="chay" onclick="openModal('Pizza Rau Củ Thập Cẩm 9inch', 150000, '../../ảnh/Menu/h10.jpg', 'Ớt Chuông, Bắp, Nấm, Hành Tây, Olive, Phô Mai Mozzarella')">
+  <img src="../../ảnh/Menu/h10.jpg" alt="Pizza Rau Củ Thập Cẩm">
+  <h3>Pizza Rau Củ Thập Cẩm</h3>
+  <p>150.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" onclick="openModal('Pizza Phô Mai Thượng Hạng 9inch', 150000, '../../ảnh/Menu/h11.jpg', 'Phô Mai Mozzarella, Phô Mai Cheddar, Phô Mai Parmesan')">
+  <img src="../../ảnh/Menu/h11.jpg" alt="Pizza Phô Mai Thượng Hạng">
+  <h3>Pizza Phô Mai Thượng Hạng</h3>
+  <p>150.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+<div class="product" class="chay" onclick="openModal('Pizza Phô Mai Truyền Thống 9inch', 110000, '../../ảnh/Menu/h12.jpg', 'Phô Mai Mozzarella, Xốt Cà Chua')">
+  <img src="../../ảnh/Menu/h12.jpg" alt="Pizza Phô Mai Truyền Thống">
+  <h3>Pizza Phô Mai Truyền Thống</h3>
+  <p>110.000₫</p>
+  <button>Đặt hàng</button>
+</div>
+
+    
+    </section>
+
+    <!-- Giỏ hàng -->
+    <aside class="cart">
+      <h2>Giỏ hàng</h2>
+    </aside>
+  </div>
+
+  <!-- Modal chi tiết sản phẩm -->
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div class="modal-body">
+        <div class="modal-left">
+          <img id="modal-img" src="" alt="Pizza" />
+        </div>
+        <div class="modal-info">
+          <div>
+            <h3 id="modal-name">Tên Pizza</h3>
+            <p id="modal-price">Giá: 0₫</p>
+            <p id="modal-desc">Mô tả sản phẩm sẽ hiển thị ở đây.</p>
+          </div>
+         
+
+
+          <div class="action-row">
+            <div class="quantity-selector">
+              <button onclick="changeQuantity(-1)">-</button>
+              <span id="quantity">1</span>
+              <button onclick="changeQuantity(1)">+</button>
+            </div>
+            <button id="confirm-add-btn">Thêm vào giỏ hàng</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>🍕 Pizzafooder</h2>
+      <p>Thương hiệu pizza tươi ngon dành cho mọi gia đình Việt.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Liên kết</h3>
+      <ul>
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">Thực đơn</a></li>
+        <li><a href="#">Khuyến mãi</a></li>
+        
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Liên hệ</h3>
+      <p>📞 1900 123 456</p>
+      <p>📧 support@pizzafooder.vn</p>
+      <p>🏠 123 Đường Pizza, TP. HCM</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Pizzafooder. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="../../java/Menu/script.js"></script>
+</body>
+</html>

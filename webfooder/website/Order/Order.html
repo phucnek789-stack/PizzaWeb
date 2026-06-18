@@ -1,0 +1,114 @@
+<!Doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fooder - Fooder's Pizza Việt Nam</title>
+  <link rel="stylesheet" href="../../css/header.css"> 
+  <link rel="stylesheet" href="../../css/footer.css"> 
+  <link rel="stylesheet" href="../../css/Order/Order.css">
+</head>
+<header>
+     <nav class="container">
+        <div class="allLogo">
+        <a href="../../website/Home/Home.html" id="logo" >
+            <img src="../../ảnh/Home/pixlr-image-generator-687c473e3610909ef03ba345-Photoroom.png"  alt="PizzaFooder Logo"  >
+            
+            </a>
+            <a href="../../website/Home/Home.html" id="brandname" >
+            <b>PizzaFooder</b>
+            </a></div>
+        <ul id="menu">
+            <li id><a href="../../website/Menu/text.html"><b>Thực đơn</b></a></li>
+           
+    </ul>
+  </nav>
+  </header>
+<p id="LuuY"><b>Lưu ý: Sau khi gửi đơn nhân viên bên hệ thống sẽ gọi điện dể xác nhận lại đơn hàng của mình!</b></p>
+<body class="page">
+
+    <main class="clearfix">
+        
+        <section class="form-section">
+            <form id="orderForm">
+                <label for="name">Họ và tên:</label>
+                <input type="text" id="name" name="name" required/>
+
+                <label for="phoneNum">Số điện thoại:</label>
+                <input type="tel" id="phoneNum" name="phoneNum"
+                    inputmode="numeric" pattern="\d{10}" maxlength="10"
+                    required/>
+                <div id="phoneError" class="error-msg">
+                Số điện thoại phải có 10 số.
+                </div>
+
+                <label for="address">Địa chỉ:</label>
+                <input type="text" id="address" name="address" required/> 
+
+                <label>Phương thức giao hàng:</label>
+                <div class="delivery-option">
+                    <label>
+                        <input type="radio" name="delivery" value="Đặt đến lấy hàng" checked onchange="updateSummary()"/>Đặt đến lấy
+                    </label>
+
+                    <label>
+                        <input type="radio" name="delivery" value="Giao hàng tận nơi" onchange="updateSummary()"/>Giao hàng tận nơi
+                    </label>
+                </div>
+
+                <label for="payment">Phương thức thanh toán</label>
+                <select id="payment" name="payment" onchange="updateSummary()">
+                    <option value="Thanh toán khi nhận hàng">Thanh toán khi nhận hàng</option>
+                    <option value="Chuyển khoản">Chuyển khoản</option>
+                </select>
+                <img id="qrCode" src="https://png.pngtree.com/element_our/20200610/ourlarge/pngtree-technology-qr-code-image_2235725.jpg" alt="QR Code chuyển khoản" style="display:none; width: 200px; margin-top: 10px;">
+                <label id="proofLabel" for="paymentProof" style="display:none;">Ảnh xác nhận thanh toán:</label>
+                <label for="paymentProof" class="custom-file-upload" id="uploadBtn" style="display:none;">Thêm ảnh</label>
+                <input type="file" id="paymentProof" accept="image/*" style="display:none;">
+                <img id="previewProof" style="display:none; max-width: 200px; margin-top: 10px;">
+                <br>
+                <label for="note">Ghi chú</label>
+                <textarea name="note" id="note" rows="4"></textarea>
+
+                <button type="submit">Gửi đơn</button>
+            </form>
+        </section>
+
+        <aside class="order-summary">
+            <h2>Đơn Hàng của bạn:</h2>
+            <p id="summaryText">Xin mời gọi món...</p> 
+        </aside>
+    </main>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>🍕 Pizzafooder</h2>
+      <p>Thương hiệu pizza tươi ngon dành cho mọi gia đình Việt.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Liên kết</h3>
+      <ul>
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">Thực đơn</a></li>
+        <li><a href="#">Khuyến mãi</a></li>
+        
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Liên hệ</h3>
+      <p>📞 1900 123 456</p>
+      <p>📧 support@pizzafooder.vn</p>
+      <p>🏠 123 Đường Pizza, TP. HCM</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Pizzafooder. All rights reserved.</p>
+  </div>
+</footer>
+   
+    <script src="../../java/Order/Order.js"></script>
+</body>
+</html>

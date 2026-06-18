@@ -1,0 +1,101 @@
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff7f0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #eea47f;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 10px 0;
+    }
+
+    nav.order-menu {
+      margin-top: 10px;
+    }
+
+    nav.order-menu a {
+      margin: 0 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav.order-menu a:hover {
+      text-decoration: none;
+    }
+
+    main {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .order-tracking {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fffef8;
+      border: 2px solid #ffcba4;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .order-tracking h2 {
+      text-align: center;
+      color: #d35400;
+    }
+
+    .tracking-steps {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    .tracking-steps .step {
+      position: relative;
+      padding-left: 30px;
+      margin-bottom: 15px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    .tracking-steps .step::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 14px;
+      height: 14px;
+      background-color: #ccc;
+      border-radius: 50%;
+    }
+
+    .tracking-steps .done::before {
+      background-color: #2ecc71;
+    }
+
+    .tracking-steps .current::before {
+      background-color: #f39c12;
+    }
+
+    .tracking-steps .current {
+      font-weight: bold;
+      color: #e67e22;
+    }
+
+    footer {
+      background-color: #eea47f;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+    }
